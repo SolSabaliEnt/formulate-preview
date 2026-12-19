@@ -19,7 +19,51 @@
       
       <script type="module" crossorigin src="/assets/index-D38_tXw3.js"></script>
       <link rel="stylesheet" crossorigin href="/assets/index-D9EPE6Lu.css">
-    <link rel="manifest" href="/manifest.webmanifest"></head>
+    <link rel="manifest" href="/manifest.webmanifest"><style id="public-form-responsive">
+      /* Public form screens must grow with their content. Keep the fixed-height chat shell intact. */
+      #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) {
+        height: auto;
+        max-height: none;
+        min-height: 100dvh;
+        overflow-x: clip;
+        overflow-y: visible;
+      }
+      #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] {
+        flex: 1 0 auto;
+        min-width: 0;
+      }
+      #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] > * {
+        flex-shrink: 0;
+        max-width: 100%;
+      }
+      @media (max-width: 639px) {
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] {
+          justify-content: flex-start;
+          padding-top: max(1rem, env(safe-area-inset-top));
+          padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+          padding-left: max(1rem, env(safe-area-inset-left));
+          padding-right: max(1rem, env(safe-area-inset-right));
+        }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] > .mb-6 { margin-bottom: 1rem; }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] > .mb-6 > .mb-6 { margin-bottom: 1rem; }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] .fm-floating-form-card {
+          padding: 1.25rem;
+          overflow-wrap: anywhere;
+        }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] .fm-floating-form-card .fm-editorial-title {
+          font-size: clamp(1.5rem, 6vw, 2rem);
+          line-height: 1.2;
+        }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] .fm-floating-form-card .text-lg {
+          font-size: 1rem;
+          line-height: 1.55;
+        }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] .fm-floating-form-card .mb-8 { margin-bottom: 1.25rem; }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] .fm-floating-form-card p.mb-6.mt-2.text-center.text-xs { display: none; }
+        #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] > p.mt-8 { margin-top: 1.25rem; }
+      }
+</style>
+    </head>
 
     <body>
       
