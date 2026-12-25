@@ -17,7 +17,7 @@
       <meta name="robots" content="noindex, nofollow" />
       <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
       
-      <script type="module" crossorigin src="/assets/index-D38_tXw3.js"></script>
+      <script type="module">if(!document.documentElement.classList.contains('fm-home')){import('/assets/index-D38_tXw3.js');}</script>
       <link rel="stylesheet" crossorigin href="/assets/index-D9EPE6Lu.css">
     <link rel="manifest" href="/manifest.webmanifest"><style id="public-form-responsive">
       /* Public form screens must grow with their content. Keep the fixed-height chat shell intact. */
@@ -63,11 +63,111 @@
         #root .h-dvh.max-h-dvh.overflow-hidden:has(> [class~="min-h-[100dvh]"]) > [class~="min-h-[100dvh]"] > p.mt-8 { margin-top: 1.25rem; }
       }
 </style>
-    </head>
+    <style id="formulate-home-css">
+html.fm-home,html.fm-home body{height:auto;min-height:100%;margin:0;overflow:visible;background:#f7f8fc}
+.fm-home #root{display:none}
+#fm-landing{--ink:#14203b;--muted:#53617b;--blue:#345fe8;--line:#e1e6f2;color:var(--ink);background:#f7f8fc;font:16px/1.6 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;isolation:isolate;-webkit-font-smoothing:antialiased}
+#fm-landing *{box-sizing:border-box}
+#fm-landing h1,#fm-landing h2,#fm-landing h3,#fm-landing p{margin:0}
+#fm-landing a{color:inherit;text-decoration:none}
+#fm-landing a:focus-visible{outline:3px solid #345fe8;outline-offset:4px}
+#fm-landing .wrap{width:min(1170px,calc(100% - 72px));margin:auto}
+#fm-landing .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:88px}
+#fm-landing .logo{display:inline-flex;flex-shrink:0;align-items:center}
+#fm-landing .logo img{display:block;width:184px;height:auto;max-width:100%}
+#fm-landing .links{display:flex;gap:28px;font-size:14px;font-weight:650;color:var(--muted)}
+#fm-landing .links a:hover{color:var(--blue)}
+#fm-landing .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 20px;border-radius:11px;border:1px solid transparent;font-size:14px;font-weight:750;line-height:1.35;transition:transform .18s,box-shadow .18s}
+#fm-landing .btn:hover{transform:translateY(-2px)}
+#fm-landing .primary{background:var(--blue);color:#fff;box-shadow:0 8px 24px #345fe82b}
+#fm-landing .secondary{border-color:#dce2ef;background:white;color:var(--ink)}
+#fm-landing .hero{display:grid;grid-template-columns:1fr .95fr;align-items:center;gap:62px;padding-block:76px 90px}
+#fm-landing .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#3154c7;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+#fm-landing .dot{height:8px;width:8px;border-radius:50%;background:#28ba8a;box-shadow:0 0 0 4px #28ba8a20}
+#fm-landing h1{font-size:clamp(44px,5.6vw,74px);line-height:1.04;letter-spacing:-.065em;font-weight:750;margin-top:22px}
+#fm-landing h1 span{display:block;color:var(--blue)}
+#fm-landing .lead{font-size:18px;color:var(--muted);max-width:520px;margin-top:25px;line-height:1.72}
+#fm-landing .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}
+#fm-landing .note{color:#66738b;font-size:12px;margin-top:18px}
+#fm-landing .stage{position:relative;min-width:0;display:grid;align-items:center;min-height:430px;border:1px solid #dbe3f6;border-radius:26px;padding:28px;overflow:hidden;background:radial-gradient(ellipse at 95% 0,#d4fff0,transparent 55%),radial-gradient(ellipse at 0 100%,#c7d5ff,transparent 60%),#e9edff}
+#fm-landing .stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#6578b826 1px,transparent 1px);background-size:19px 19px;pointer-events:none}
+#fm-landing .window{position:relative;background:white;border:1px solid #dce3f0;border-radius:18px;box-shadow:0 22px 60px #30416a22;overflow:hidden;min-width:0}
+#fm-landing .windowbar{display:flex;align-items:center;gap:6px;border-bottom:1px solid #e8ecf4;padding:13px 16px;font-size:10px;font-weight:700;color:#63708b}
+#fm-landing .windowbar i{height:7px;width:7px;background:#d6ddeb;border-radius:50%}
+#fm-landing .windowbar span{margin-left:auto}
+#fm-landing .windowbody{padding:25px 24px 22px}
+#fm-landing .windowtop{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px;color:#65718b;font-weight:700}
+#fm-landing .samplebrand{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:13px;font-weight:800}
+#fm-landing .samplebrand b{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#345fe8;color:white;font-size:17px}
+#fm-landing .progress{height:5px;background:#edf0f7;border-radius:5px;margin:15px 0 24px;overflow:hidden}
+#fm-landing .progress:before{content:"";display:block;height:100%;width:50%;border-radius:5px;background:linear-gradient(90deg,#345fe8,#2ed8a3)}
+#fm-landing .window h3{font-size:24px;font-weight:750;line-height:1.25;letter-spacing:-.04em}
+#fm-landing .window p{font-size:12px;color:var(--muted);margin-top:7px}
+#fm-landing .options{display:grid;gap:8px;margin-top:19px}
+#fm-landing .option{display:flex;align-items:center;gap:10px;min-height:42px;padding:9px 12px;border:1px solid #e0e6f2;border-radius:9px;font-size:12px;font-weight:650}
+#fm-landing .option i{display:grid;place-items:center;width:21px;height:21px;flex-shrink:0;border-radius:6px;background:#f1f3f9;color:#6c7994;font-size:10px;font-style:normal}
+#fm-landing .option.selected{border-color:#7292f8;background:#f0f4ff;color:#264bbf}
+#fm-landing .selected i{background:#345fe8;color:#fff}
+#fm-landing .option em{margin-left:auto;font-style:normal}
+#fm-landing .windowfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;color:#68748b;font-size:10px}
+#fm-landing .fakebtn{padding:8px 14px;border-radius:8px;background:#345fe8;color:white;font-size:11px;font-weight:750}
+#fm-landing .strip{background:#fff;border-block:1px solid var(--line)}
+#fm-landing .stripinner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;padding-block:22px}
+#fm-landing .stripinner p{font-size:11px;color:#65718b;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+#fm-landing .audiences{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:13px;color:#495773;font-weight:650}
+#fm-landing .audiences span:before{content:"";display:inline-block;width:6px;height:6px;margin-right:8px;background:#28ba8a;border-radius:50%;vertical-align:2px}
+#fm-landing .section{padding-block:86px;scroll-margin-top:16px}
+#fm-landing .section h2{font-size:clamp(32px,4.1vw,49px);font-weight:750;line-height:1.13;letter-spacing:-.05em;max-width:800px;margin-top:13px}
+#fm-landing .sectionlead{font-size:16px;color:var(--muted);max-width:650px;margin-top:15px;line-height:1.7}
+#fm-landing .formats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-top:32px}
+#fm-landing .format{display:flex;flex-direction:column;min-width:0;padding:22px;border:1px solid var(--line);border-radius:17px;background:#fff;transition:transform .18s,box-shadow .18s,border-color .18s}
+#fm-landing .format:hover{transform:translateY(-4px);border-color:#9ab0ff;box-shadow:0 12px 28px #17264e0d}
+#fm-landing .symbol{display:grid;place-items:center;width:47px;height:47px;border-radius:13px;background:#edf2ff;color:#345fe8;margin-bottom:20px}
+#fm-landing .symbol svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#fm-landing .format:nth-child(2) .symbol{background:#f0eaff;color:#8254d3}
+#fm-landing .format:nth-child(3) .symbol{background:#e5f8f4;color:#16886d}
+#fm-landing .format:nth-child(4) .symbol{background:#fff1da;color:#aa6a11}
+#fm-landing .format h3{font-size:20px;font-weight:750;letter-spacing:-.03em}
+#fm-landing .format p{color:var(--muted);font-size:13px;line-height:1.65;margin:8px 0 24px;flex:1}
+#fm-landing .format .try{color:#3154c7;font-size:13px;font-weight:750}
+#fm-landing .workflow{background:#fff;border-block:1px solid var(--line)}
+#fm-landing .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:35px;margin-top:34px}
+#fm-landing .steps article{border-top:1px solid var(--line);padding-top:22px}
+#fm-landing .number{color:#345fe8;font-size:12px;font-weight:800;letter-spacing:.08em}
+#fm-landing .steps h3{font-size:22px;font-weight:750;letter-spacing:-.035em;margin-top:12px}
+#fm-landing .steps p{color:var(--muted);font-size:14px;line-height:1.65;margin-top:9px}
+#fm-landing .cta{padding-block:65px}
+#fm-landing .ctabox{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:44px;border-radius:23px;background:radial-gradient(ellipse at 100% 0,#2f4f98,transparent 60%),#14213e;color:white}
+#fm-landing .ctabox h2{font-size:clamp(28px,4vw,44px);font-weight:750;line-height:1.13;letter-spacing:-.04em}
+#fm-landing .ctabox p{color:#c9d3eb;font-size:15px;max-width:550px;margin-top:12px}
+#fm-landing .ctabox .btn{background:white;color:#243b84;flex-shrink:0}
+#fm-landing .footer{border-top:1px solid var(--line);padding-block:28px;color:#63718a;font-size:12px}
+#fm-landing .footerinner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+#fm-landing .footer .logo img{width:135px}
+#fm-landing .footer nav{display:flex;flex-wrap:wrap;gap:20px}
+@media(max-width:950px){#fm-landing .hero{gap:28px;padding-block:54px 64px}#fm-landing .stage{min-height:390px;padding:17px}#fm-landing .windowbody{padding:20px 17px}#fm-landing .formats{grid-template-columns:repeat(2,minmax(0,1fr))}#fm-landing .links{gap:15px}}
+@media(max-width:720px){#fm-landing .wrap{width:calc(100% - 36px)}#fm-landing .nav{min-height:75px;gap:12px}#fm-landing .links{display:none}#fm-landing .logo img{width:146px}#fm-landing .nav .btn{min-height:42px;padding:9px 13px}#fm-landing .hero{grid-template-columns:1fr;gap:34px;padding-block:34px 46px}#fm-landing h1{font-size:clamp(42px,10vw,62px)}#fm-landing .lead{font-size:16px;margin-top:19px}#fm-landing .stage{min-height:0;padding:15px}#fm-landing .section{padding-block:53px}#fm-landing .steps{grid-template-columns:1fr;gap:24px}#fm-landing .ctabox{align-items:flex-start;flex-direction:column;padding:30px 23px}#fm-landing .cta{padding-block:42px}#fm-landing .formats{gap:12px}#fm-landing .format{padding:17px}}
+@media(max-width:375px){#fm-landing .formats{grid-template-columns:1fr}#fm-landing .actions .btn{width:100%}#fm-landing .logo img{width:125px}#fm-landing .window h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){#fm-landing *{transition:none!important;scroll-behavior:auto!important}}
+</style><script>(function(){var host=location.hostname.toLowerCase(),base="/";var platform=host==='formulateforms.com'||host==='www.formulateforms.com'||host==='localhost'||host==='127.0.0.1'||(host.includes('formulate')&&host.endsWith('.onrender.com'));var standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;var safeHash=!location.hash||location.hash==='#formats'||location.hash==='#how-it-works';var safeQuery=Array.from(new URLSearchParams(location.search).keys()).every(function(k){return k.startsWith('utm_')||k==='gclid'||k==='fbclid';});if(platform&&location.pathname===base&&!standalone&&safeHash&&safeQuery){document.documentElement.classList.add('fm-home');document.title='Formulate | Better questions. Better connections.';document.querySelector('meta[name="description"]').setAttribute('content','Create branded forms, applications, and intake experiences. Explore four form experiences with Formulate.');}})();</script>
+</head>
 
     <body>
       
       <div id="root"></div>
+<template id="formulate-public-home-template"><div id="fm-landing">
+<header class="wrap nav"><a class="logo" href="/" aria-label="Formulate home"><img src="/brand/formulate-logo-official-transparent.png" alt="Formulate" width="918" height="197"></a><nav class="links" aria-label="Main navigation"><a href="#formats">Form experiences</a><a href="#how-it-works">How it works</a></nav><a class="btn secondary" href="/login">Sign in ↗</a></header>
+<main><section class="wrap hero" aria-labelledby="fm-headline"><div><span class="eyebrow"><span class="dot"></span>The branded response studio</span><h1 id="fm-headline">Better questions. <span>Better connections.</span></h1><p class="lead">Create beautiful, branded forms, intake experiences, and applications that feel like your business. Share them anywhere and turn responses into meaningful next steps.</p><div class="actions"><a class="btn primary" href="#formats">Explore form experiences →</a><a class="btn secondary" href="/login">Open workspace</a></div><p class="note">One studio. Multiple brands. A more intentional way to collect responses.</p></div>
+<div class="stage" role="img" aria-label="Illustration of a branded form with a progress indicator and three answer choices."><div class="window" aria-hidden="true"><div class="windowbar"><i></i><i></i><i></i><span>FORM EXPERIENCE · PREVIEW</span></div><div class="windowbody"><div class="windowtop"><div class="samplebrand"><b>✳</b>Your brand</div><span>02 / 04</span></div><div class="progress"></div><h3>What would you like to accomplish?</h3><p>Tell us a little about your goals.</p><div class="options"><div class="option selected"><i>A</i>Start a new project <em>✓</em></div><div class="option"><i>B</i>Grow my organization</div><div class="option"><i>C</i>Explore my options</div></div><div class="windowfoot"><span>Powered by Formulate</span><span class="fakebtn">Continue →</span></div></div></div></div></section>
+<div class="strip"><div class="wrap stripinner"><p>Designed for people doing meaningful work</p><div class="audiences"><span>Businesses</span><span>Consultants</span><span>Ministries &amp; nonprofits</span><span>Creators</span></div></div></div>
+<section id="formats" class="wrap section"><span class="eyebrow">Four ways to connect</span><h2>Not every question needs the same kind of form.</h2><p class="sectionlead">Choose an experience that matches the moment. Explore the actual form demos to see how each format feels.</p><div class="formats"><a class="format" href="/f/classic"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Classic</h3><p>A guided, one-question-at-a-time flow for thoughtful onboarding, applications, and client intake.</p><span class="try">Try Classic →</span></a>
+<a class="format" href="/f/card"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Card</h3><p>Visual choices and approachable interactions for discovery, preferences, and guided decisions.</p><span class="try">Try Card →</span></a>
+<a class="format" href="/f/chat"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 9 9 0 0 1-3.4-.7L4 20l1.2-4.6A8 8 0 1 1 20 11.5Z"/><path d="M8 11.5h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.6"/></svg></div><h3>Chat</h3><p>Conversational questions that feel more like a personal exchange than a traditional form.</p><span class="try">Try Chat →</span></a>
+<a class="format" href="/f/pulse"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></div><h3>Pulse</h3><p>Quick, mobile-first responses for events, QR codes, feedback, and fast-moving moments.</p><span class="try">Try Pulse →</span></a></div></section>
+<section id="how-it-works" class="workflow"><div class="wrap section"><span class="eyebrow">From idea to insight</span><h2>Build it. Share it. Understand it.</h2><p class="sectionlead">Manage your brands, forms, and responses in one organized workspace.</p><div class="steps"><article><span class="number">01 / CREATE</span><h3>Make it yours.</h3><p>Start with a template or build a form around your own questions, visual identity, and workflow.</p></article><article><span class="number">02 / SHARE</span><h3>Meet people where they are.</h3><p>Publish a form link and share it with clients, customers, communities, or event attendees.</p></article><article><span class="number">03 / RESPOND</span><h3>Put responses to work.</h3><p>Review submissions and analytics, organize your intake, and make your next move with more context.</p></article></div></div></section>
+<section class="wrap cta"><div class="ctabox"><div><h2>Every meaningful connection starts with a question.</h2><p>Explore a form experience, or sign in to your Formulate workspace to build your own.</p></div><a class="btn" href="/login">Open Formulate →</a></div></section></main>
+<footer class="footer"><div class="wrap footerinner"><a class="logo" href="/" aria-label="Formulate home"><img src="/brand/formulate-logo-official-transparent.png" alt="Formulate" width="918" height="197"></a><span>Formulate · A branded form and response studio.</span><nav aria-label="Footer navigation"><a href="#formats">Form experiences</a><a href="/login">Sign in</a></nav></div></footer></div></template>
+<script>if(document.documentElement.classList.contains('fm-home')){document.body.appendChild(document.getElementById('formulate-public-home-template').content.cloneNode(true));if(location.hash){requestAnimationFrame(function(){document.getElementById(location.hash.slice(1))?.scrollIntoView();});}}</script>
       
     </body>
   </html>
